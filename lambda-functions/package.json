@@ -1,0 +1,28 @@
+{
+  "name": "aws-serverless-todo-lambdas",
+  "version": "1.0.0",
+  "description": "AWS Lambda functions for Serverless Todo Application",
+  "main": "index.js",
+  "scripts": {
+    "package": "npm install && npm run package:all",
+    "package:all": "npm run package:create && npm run package:list && npm run package:get && npm run package:update && npm run package:delete",
+    "package:create": "zip -r createTask.zip createTask.js node_modules/",
+    "package:list": "zip -r listTasks.zip listTasks.js node_modules/",
+    "package:get": "zip -r getTask.zip getTask.js node_modules/",
+    "package:update": "zip -r updateTask.zip updateTask.js node_modules/",
+    "package:delete": "zip -r deleteTask.zip deleteTask.js node_modules/"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "serverless",
+    "dynamodb",
+    "nodejs"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.450.0",
+    "@aws-sdk/lib-dynamodb": "^3.450.0"
+  }
+}
