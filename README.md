@@ -2,7 +2,6 @@
 
 > A production-ready, full-stack serverless task management application built with AWS Lambda, API Gateway, DynamoDB, and React.
 
-![Application Banner](./screenshots/app-screenshot.png)
 
 [![AWS](https://img.shields.io/badge/AWS-Serverless-orange?logo=amazon-aws)](https://aws.amazon.com/)
 [![React](https://img.shields.io/badge/React-18.3.1-blue?logo=react)](https://react.dev/)
@@ -252,7 +251,7 @@ Quick Summary:
 ## 📸 Screenshots
 
 ### Application Interface
-![Application Screenshot](./screenshots/app-screenshot.png)
+![Application Screenshot](./screenshots/screenshot.png)
 *Modern, minimalistic UI with task management features*
 
 ---
@@ -467,9 +466,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourwebsite.com](https://yourwebsite.com)
+- GitHub: [@Rutvik1803](https://github.com/rutvik1803)
+- LinkedIn: [Rutvik Rana](https://www.linkedin.com/in/rutvik-rana-403378193/)
+- Portfolio: [https://rutvik-rana.vercel.app](https://rutvik-rana.vercel.app)
 
 ---
 
@@ -510,8 +509,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ## 📧 Support
 
 For questions or issues:
-- Open an [issue](https://github.com/yourusername/aws-serverless-todo-app/issues)
-- Email: your.email@example.com
+- Open an [issue](https://github.com/rutvik1803/aws-todo/issues)
+- Email: rutvik.rana06@gmail.com
 
 ---
 
